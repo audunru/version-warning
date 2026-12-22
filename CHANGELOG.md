@@ -1,3 +1,11 @@
+# [5.0.0](https://github.com/audunru/version-warning/compare/v4.1.0...v5.0.0) (2026-12-22)
+
+* feat!: require PHP 8.4 ([#129](https://github.com/audunru/version-warning/issues/129)) ([96b6315](https://github.com/audunru/version-warning/commit/96b63158540580950542bc47de92a493bbb24dc0))
+
+### BREAKING CHANGES
+
+* PHP 8.4 is now the minimum required version.
+
 # [4.1.0](https://github.com/audunru/version-warning/compare/v4.0.0...v4.1.0) (2026-05-25)
 
 
